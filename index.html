@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#142536">
+
+    <title>THE MERIDIAN | Luxury Hotel Booking</title>
+
+    <meta name="description" content="Discover exceptional luxury hotels, beautiful destinations and unforgettable stays with THE MERIDIAN. Stay Beyond Ordinary.">
+
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>EXPERIENCE THE EXTRAORDINARY. DISCOVER YOUR NEXT ESCAPE.</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+
+            <a href="#" class="brand">
+                <img src="logo.png" alt="THE MERIDIAN Logo">
+                <span>THE <strong>MERIDIAN</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#hotels" class="nav-link">Our Hotels</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#booking" class="nav-booking">Find a Stay</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-image">
+                <img src="hero-hotel.png" alt="Luxury resort surrounded by beautiful scenery">
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <span class="eyebrow">WELCOME TO THE MERIDIAN</span>
+
+                <h1>Discover a World<br>Beyond <em>Ordinary.</em></h1>
+
+                <p>
+                    Extraordinary destinations. Exceptional hospitality.
+                    Unforgettable moments.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary">Explore Stays</a>
+                    <a href="#experience" class="btn btn-outline">Discover Experiences</a>
+                </div>
+
+                <div class="hero-bottom">
+                    <span></span>
+                    <span>01 — 09</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING SEARCH -->
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <div class="booking-panel">
+
+                    <div class="booking-heading">
+                        <span class="eyebrow">PLAN YOUR ESCAPE</span>
+                        <h2>Find Your Perfect Stay</h2>
+                    </div>
+
+                    <form id="hotelSearchForm" class="booking-form">
+
+                        <div class="booking-field">
+                            <label for="destination">Destination</label>
+                            <select id="destination" required>
+                                <option value="">Where are you going?</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="bali">Bali</option>
+                                <option value="dubai">Dubai</option>
+                                <option value="switzerland">Switzerland</option>
+                                <option value="goa">Goa</option>
+                                <option value="kerala">Kerala</option>
+                                <option value="all">All Destinations</option>
+                            </select>
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="checkIn">Check In</label>
+                            <input type="date" id="checkIn" required>
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="checkOut">Check Out</label>
+                            <input type="date" id="checkOut" required>
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="guests">Guests</label>
+                            <select id="guests">
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                            </select>
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="rooms">Rooms</label>
+                            <select id="rooms">
+                                <option value="1" selected>1 Room</option>
+                                <option value="2">2 Rooms</option>
+                                <option value="3">3 Rooms</option>
+                                <option value="4">4 Rooms</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary search-btn">
+                            Search Hotels
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section section-padding" id="about">
+            <div class="container intro-grid">
+
+                <div class="intro-label">
+                    <span class="eyebrow">THE MERIDIAN EXPERIENCE</span>
+                    <span class="vertical-label">HOSPITALITY REDEFINED</span>
+                </div>
+
+                <div class="intro-content">
+                    <h2>Not just a stay.<br>A <em>feeling</em> to remember.</h2>
+
+                    <p>
+                        We believe travel should be more than reaching a destination.
+                        It should be about discovering places that inspire you,
+                        experiences that move you and hospitality that makes
+                        every moment unforgettable.
+                    </p>
+
+                    <a href="#experience" class="text-link">Discover Our Philosophy →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DESTINATIONS -->
+        <section class="destinations-section section-padding" id="destinations">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">EXPLORE THE WORLD</span>
+                        <h2>Journeys Worth <em>Taking</em></h2>
+                    </div>
+
+                    <p>
+                        From tropical coastlines to breathtaking mountain escapes,
+                        discover somewhere extraordinary.
+                    </p>
+                </div>
+
+                <div class="destination-grid">
+
+                    <a href="#hotels" class="destination-card" data-destination="maldives">
+                        <img src="hotel-1.png" alt="Maldives luxury resort">
+                        <div class="destination-info">
+                            <span>ISLAND ESCAPE</span>
+                            <h3>Maldives</h3>
+                            <p>Discover Paradise →</p>
+                        </div>
+                    </a>
+
+                    <a href="#hotels" class="destination-card" data-destination="bali">
+                        <img src="hotel-2.png" alt="Bali tropical luxury resort">
+                        <div class="destination-info">
+                            <span>TROPICAL RETREAT</span>
+                            <h3>Bali</h3>
+                            <p>Explore Bali →</p>
+                        </div>
+                    </a>
+
+                    <a href="#hotels" class="destination-card" data-destination="dubai">
+                        <img src="hotel-3.png" alt="Dubai luxury hotel">
+                        <div class="destination-info">
+                            <span>URBAN LUXURY</span>
+                            <h3>Dubai</h3>
+                            <p>Discover Dubai →</p>
+                        </div>
+                    </a>
+
+                    <a href="#hotels" class="destination-card" data-destination="switzerland">
+                        <img src="hotel-4.png" alt="Swiss mountain hotel">
+                        <div class="destination-info">
+                            <span>ALPINE ESCAPE</span>
+                            <h3>Switzerland</h3>
+                            <p>Explore the Alps →</p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HOTELS -->
+        <section class="hotels-section section-padding" id="hotels">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">HANDPICKED FOR YOU</span>
+                        <h2>Exceptional <em>Stays</em></h2>
+                    </div>
+
+                    <p>
+                        Carefully selected properties for travellers
+                        who appreciate the extraordinary.
+                    </p>
+                </div>
+
+                <div class="hotel-toolbar">
+                    <div class="hotel-filters">
+                        <button class="filter-btn active" data-filter="all">All Stays</button>
+                        <button class="filter-btn" data-filter="beach">Beach</button>
+                        <button class="filter-btn" data-filter="city">City</button>
+                        <button class="filter-btn" data-filter="mountain">Mountain</button>
+                        <button class="filter-btn" data-filter="villa">Private Villas</button>
+                    </div>
+
+                    <select id="hotelSort" aria-label="Sort hotels">
+                        <option value="recommended">Recommended</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+                </div>
+
+                <div class="hotel-grid" id="hotelGrid">
+
+                    <!-- HOTEL 1 -->
+                    <article class="hotel-card"
+                        data-id="1"
+                        data-name="Azure Paradise Resort"
+                        data-location="Maldives"
+                        data-category="beach"
+                        data-price="32000"
+                        data-rating="4.9"
+                        data-image="hotel-1.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-1.png" alt="Azure Paradise Resort">
+                            <span class="hotel-tag">EXCLUSIVE</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">MALDIVES · PRIVATE ISLAND</div>
+                            <h3>Azure Paradise Resort</h3>
+                            <div class="hotel-rating">★ 4.9 <span>Exceptional</span></div>
+                            <p>Overwater villas · Infinity pool · Ocean views</p>
+                            <div class="hotel-price">
+                                <strong>₹32,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 2 -->
+                    <article class="hotel-card"
+                        data-id="2"
+                        data-name="The Ubud Sanctuary"
+                        data-location="Bali"
+                        data-category="villa"
+                        data-price="18500"
+                        data-rating="4.8"
+                        data-image="hotel-2.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-2.png" alt="The Ubud Sanctuary">
+                            <span class="hotel-tag">GUEST FAVOURITE</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">BALI · UBUD</div>
+                            <h3>The Ubud Sanctuary</h3>
+                            <div class="hotel-rating">★ 4.8 <span>Exceptional</span></div>
+                            <p>Private villas · Forest views · Spa</p>
+                            <div class="hotel-price">
+                                <strong>₹18,500</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 3 -->
+                    <article class="hotel-card"
+                        data-id="3"
+                        data-name="The Grand Meridian"
+                        data-location="Dubai"
+                        data-category="city"
+                        data-price="27500"
+                        data-rating="4.9"
+                        data-image="hotel-3.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-3.png" alt="The Grand Meridian">
+                            <span class="hotel-tag">LUXURY COLLECTION</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">DUBAI · DOWNTOWN</div>
+                            <h3>The Grand Meridian</h3>
+                            <div class="hotel-rating">★ 4.9 <span>Exceptional</span></div>
+                            <p>Skyline views · Fine dining · Rooftop pool</p>
+                            <div class="hotel-price">
+                                <strong>₹27,500</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 4 -->
+                    <article class="hotel-card"
+                        data-id="4"
+                        data-name="Alpine Crown Retreat"
+                        data-location="Switzerland"
+                        data-category="mountain"
+                        data-price="35000"
+                        data-rating="4.9"
+                        data-image="hotel-4.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-4.png" alt="Alpine Crown Retreat">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">SWITZERLAND · ZERMATT</div>
+                            <h3>Alpine Crown Retreat</h3>
+                            <div class="hotel-rating">★ 4.9 <span>Exceptional</span></div>
+                            <p>Mountain views · Fireplace · Fine dining</p>
+                            <div class="hotel-price">
+                                <strong>₹35,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 5 -->
+                    <article class="hotel-card"
+                        data-id="5"
+                        data-name="Coastal Serenity"
+                        data-location="Goa"
+                        data-category="beach"
+                        data-price="12500"
+                        data-rating="4.7"
+                        data-image="hotel-5.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-5.png" alt="Coastal Serenity">
+                            <span class="hotel-tag">SPECIAL ESCAPE</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">GOA · SOUTH GOA</div>
+                            <h3>Coastal Serenity</h3>
+                            <div class="hotel-rating">★ 4.7 <span>Excellent</span></div>
+                            <p>Beach access · Garden · Private pool</p>
+                            <div class="hotel-price">
+                                <strong>₹12,500</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 6 -->
+                    <article class="hotel-card"
+                        data-id="6"
+                        data-name="The Green Valley"
+                        data-location="Kerala"
+                        data-category="villa"
+                        data-price="15000"
+                        data-rating="4.8"
+                        data-image="hotel-6.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-6.png" alt="The Green Valley">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">KERALA · MUNNAR</div>
+                            <h3>The Green Valley</h3>
+                            <div class="hotel-rating">★ 4.8 <span>Exceptional</span></div>
+                            <p>Tea gardens · Mountain retreat · Spa</p>
+                            <div class="hotel-price">
+                                <strong>₹15,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 7 -->
+                    <article class="hotel-card"
+                        data-id="7"
+                        data-name="Ocean Pearl Residence"
+                        data-location="Maldives"
+                        data-category="beach"
+                        data-price="42000"
+                        data-rating="5.0"
+                        data-image="hotel-7.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-7.png" alt="Ocean Pearl Residence">
+                            <span class="hotel-tag">ULTRA LUXURY</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">MALDIVES · NORTH ATOLL</div>
+                            <h3>Ocean Pearl Residence</h3>
+                            <div class="hotel-rating">★ 5.0 <span>Outstanding</span></div>
+                            <p>Private beach · Butler service · Ocean villa</p>
+                            <div class="hotel-price">
+                                <strong>₹42,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 8 -->
+                    <article class="hotel-card"
+                        data-id="8"
+                        data-name="The Urban Grand"
+                        data-location="Dubai"
+                        data-category="city"
+                        data-price="22000"
+                        data-rating="4.8"
+                        data-image="hotel-8.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-8.png" alt="The Urban Grand">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">DUBAI · MARINA</div>
+                            <h3>The Urban Grand</h3>
+                            <div class="hotel-rating">★ 4.8 <span>Exceptional</span></div>
+                            <p>City views · Business lounge · Rooftop dining</p>
+                            <div class="hotel-price">
+                                <strong>₹22,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                    <!-- HOTEL 9 -->
+                    <article class="hotel-card"
+                        data-id="9"
+                        data-name="The Mountain Residence"
+                        data-location="Switzerland"
+                        data-category="mountain"
+                        data-price="39000"
+                        data-rating="4.9"
+                        data-image="hotel-9.png">
+
+                        <div class="hotel-image">
+                            <img src="hotel-9.png" alt="The Mountain Residence">
+                            <span class="hotel-tag">SIGNATURE STAY</span>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+
+                        <div class="hotel-info">
+                            <div class="hotel-location">SWITZERLAND · ZERMATT</div>
+                            <h3>The Mountain Residence</h3>
+                            <div class="hotel-rating">★ 4.9 <span>Exceptional</span></div>
+                            <p>Luxury suites · Snow views · Private dining</p>
+                            <div class="hotel-price">
+                                <strong>₹39,000</strong>
+                                <span>/ night</span>
+                            </div>
+                            <button class="btn btn-dark view-hotel-btn">View Property</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="no-results" id="noResults" hidden>
+                    No hotels found. Try another filter or destination.
+                </p>
+
+                <div class="center-action">
+                    <button class="btn btn-outline-dark" id="resetFilters">View All Hotels</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience-section section-padding" id="experience">
+            <div class="container experience-grid">
+
+                <div class="experience-image">
+                    <img src="room-1.png" alt="Luxury hotel suite interior">
+                    <div class="experience-image-label">
+                        <span>THE MERIDIAN COLLECTION</span>
+                    </div>
+                </div>
+
+                <div class="experience-content">
+                    <span class="eyebrow">MORE THAN A DESTINATION</span>
+                    <h2>Where every detail tells a <em>story.</em></h2>
+
+                    <p>
+                        From thoughtful service to carefully designed spaces,
+                        we bring together the finest elements of hospitality
+                        to make every stay special.
+                    </p>
+
+                    <div class="experience-points">
+                        <div>
+                            <span>01</span>
+                            <div>
+                                <h3>Exceptional Comfort</h3>
+                                <p>Beautiful spaces designed around you.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <div>
+                                <h3>Personalised Service</h3>
+                                <p>Hospitality that makes you feel at home.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <div>
+                                <h3>Memorable Experiences</h3>
+                                <p>Moments that stay with you forever.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#hotels" class="btn btn-primary">Explore Our Collection</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ROOMS -->
+        <section class="rooms-section section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A SPACE OF YOUR OWN</span>
+                        <h2>Rest in <em>Luxury</em></h2>
+                    </div>
+
+                    <p>
+                        Every room is a sanctuary, thoughtfully designed
+                        for comfort and relaxation.
+                    </p>
+                </div>
+
+                <div class="room-grid">
+
+                    <div class="room-card">
+                        <img src="room-2.png" alt="Luxury deluxe hotel room">
+                        <div class="room-info">
+                            <span>01 / COMFORT</span>
+                            <h3>Deluxe Room</h3>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <img src="room-3.png" alt="Premium hotel suite">
+                        <div class="room-info">
+                            <span>02 / ELEGANCE</span>
+                            <h3>Premium Suite</h3>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <img src="room-4.png" alt="Private luxury villa">
+                        <div class="room-info">
+                            <span>03 / EXCLUSIVITY</span>
+                            <h3>Private Villa</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section class="testimonial-section">
+            <div class="container testimonial-content">
+                <span class="eyebrow">THE ART OF HOSPITALITY</span>
+                <div class="testimonial-stars">★★★★★</div>
+
+                <h2>
+                    "The best journeys are not measured in miles,
+                    but in the moments that stay with us."
+                </h2>
+
+                <p>THE MERIDIAN PHILOSOPHY</p>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-section section-padding" id="contact">
+            <div class="container newsletter-content">
+                <span class="eyebrow">STAY INSPIRED</span>
+                <h2>Let extraordinary experiences <em>find you.</em></h2>
+
+                <p>
+                    Subscribe to discover inspiring destinations,
+                    exclusive stays and travel stories.
+                </p>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+
+                <small>By subscribing, you agree to receive occasional updates.</small>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="#" class="brand footer-logo">
+                    <img src="logo.png" alt="THE MERIDIAN Logo">
+                    <span>THE <strong>MERIDIAN</strong></span>
+                </a>
+
+                <p>
+                    Exceptional destinations.
+                    Exceptional hospitality.
+                    Stay beyond ordinary.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#hotels">Our Hotels</a>
+                <a href="#experience">Experience</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#booking">Find a Stay</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Our Promise</h3>
+                <p>Comfort</p>
+                <p>Elegance</p>
+                <p>Exceptional Hospitality</p>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© <span id="currentYear"></span> THE MERIDIAN. All rights reserved.</p>
+            <p>Designed with purpose by <a href="https://echox.co.in">ECHOX</a></p>
+        </div>
+    </footer>
+
+    <!-- HOTEL DETAILS MODAL -->
+    <div class="modal" id="hotelModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalHotelName">
+
+            <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+
+            <img src="" alt="Selected hotel" id="modalHotelImage">
+
+            <div class="modal-details">
+                <span class="eyebrow" id="modalHotelLocation"></span>
+                <h2 id="modalHotelName">Hotel Name</h2>
+                <p id="modalHotelDescription"></p>
+
+                <div class="modal-price">
+                    <strong id="modalHotelPrice"></strong>
+                    <span>/ night</span>
+                </div>
+
+                <button class="btn btn-primary" id="modalBookBtn">
+                    Continue to Booking
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal" id="bookingModal" aria-hidden="true">
+        <div class="modal-backdrop" id="bookingBackdrop"></div>
+
+        <div class="modal-content booking-modal-content" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+
+            <button class="modal-close" id="bookingClose" aria-label="Close modal">×</button>
+
+            <div class="modal-details">
+                <span class="eyebrow">RESERVE YOUR EXPERIENCE</span>
+                <h2 id="bookingTitle">Complete Your Booking</h2>
+
+                <div id="bookingSummary"></div>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+                        <label for="guestName">Full Name</label>
+                        <input type="text" id="guestName" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestEmail">Email Address</label>
+                        <input type="email" id="guestEmail" placeholder="Your email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestPhone">Phone Number</label>
+                        <input type="tel" id="guestPhone" placeholder="Your phone number" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Confirm Demo Booking
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
